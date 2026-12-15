@@ -45,7 +45,7 @@ links:
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
-  caption: 'Figure from the paper, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)'
+  caption: '[TensorInference.jl](https://github.com/TensorBFS/TensorInference.jl) logo'
   focal_point: ""
   preview_only: false
 
