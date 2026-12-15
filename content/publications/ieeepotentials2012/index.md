@@ -41,7 +41,7 @@ hugoblox:
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder. 
 image:
-  caption: 'Figure from the paper, © 2012 IEEE'
+  caption: 'Rusty-faced Parrot. Photo courtesy of Alejandro Bayer-Tamayo'
   focal_point: ""
   preview_only: false
 
